@@ -1,0 +1,4 @@
+,accuracy,precision,recall,f1,auc
+Isolation Forest,0.15,0.75,0.1579,0.2609,0.0
+Random Forest,1.0,1.0,1.0,1.0,1.0
+Autoencoder,0.049,0.375,0.0016,0.0031,0.3612
